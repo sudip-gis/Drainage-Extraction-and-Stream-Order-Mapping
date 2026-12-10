@@ -20,9 +20,7 @@ The project also examines the relationship between mountainous terrain, slope va
 ### Project Preview
 
 <p align="center">
-  <img src="Project_Overview_North_Sikkim.jpg"
-
-" width="900" alt="MAPIFY Project Overview">
+  <img src="OUTPUTS/Project_Overview_North_Sikkim.jpg" width="900" alt="MAPIFY Project Overview">
 </p>
 
 ---
