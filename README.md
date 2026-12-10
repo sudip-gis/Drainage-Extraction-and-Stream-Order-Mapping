@@ -62,3 +62,4 @@ North Sikkim, Eastern Himalayan Region, India.
 Academic Group GIS Project / Mapathon
 
 
+<img width="1025" height="672" alt="Picture7" src="https://github.com/user-attachments/assets/377f245d-3109-42d5-a6fd-de274fc603df" />
