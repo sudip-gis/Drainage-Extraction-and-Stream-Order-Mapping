@@ -65,7 +65,7 @@ The project follows a DEM-based hydrological processing workflow.
 ### Methodology Diagram
 
 <p align="center">
-  <img src="DOCUMENTS/Methodology_Diagram_North_Sikkim.png" width="1000" alt="North Sikkim GIS Methodology Diagram">
+  <img src="Methodology_Diagram_North_Sikkim.png" width="1000" alt="North Sikkim GIS Methodology Diagram">
 </p>
 
 ### Processing Workflow
