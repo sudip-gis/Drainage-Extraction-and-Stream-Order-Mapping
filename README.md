@@ -61,5 +61,4 @@ North Sikkim, Eastern Himalayan Region, India.
 ## Project Type
 Academic Group GIS Project / Mapathon
 
-## Note
-This repository documents the project presentation and its GIS methodology. Processing datasets, scripts and reproducible workflows will be added as they become available.
+
