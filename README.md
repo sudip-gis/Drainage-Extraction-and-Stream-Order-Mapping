@@ -32,7 +32,7 @@ North Sikkim is located in the Eastern Himalayan region of India. The study area
 ### Study Area Location Map
 
 <p align="center">
-  <img src="OUTPUTS/Study_Area_Locator_North_Sikkim.png" width="900" alt="North Sikkim Study Area Location Map">
+  <img src="OUTPUTS/North_Sikkim_StudyArea.png" width="900" alt="North Sikkim Study Area Location Map">
 </p>
 
 ---
